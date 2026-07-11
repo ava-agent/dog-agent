@@ -26,6 +26,11 @@ npm-debug.*
 yarn-debug.*
 yarn-error.*
 
+# generated QA screenshots
+/feed-demo.png
+/matching-demo.png
+/docs/images/*-working.png
+
 # macOS
 .DS_Store
 *.pem
