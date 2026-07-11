@@ -120,6 +120,6 @@ web/                              # 体验站 (Next.js)
 NEXT_PUBLIC_SUPABASE_URL=https://xxx.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=xxx
 ARK_API_KEY=xxx           # 服务端专用，不暴露给前端
-ARK_BASE_URL=https://ark.cn-beijing.volces.com/api/coding/v3
+ARK_BASE_URL=https://ark.cn-beijing.volces.com/api/plan/v3
 ARK_CHAT_MODEL=doubao-seed-2-0-code-preview-260215
 ```
